@@ -3,7 +3,6 @@
 
 
 ## 📚 Course Outline
-- **History & Motivation:** why pipeline automation matters and the deployment metrics it influences.
 - **Why GitHub Actions?:** managed runners, marketplace, and comparisons with other CI/CD tools.
 - **Core Features:** workflows, jobs, steps, events, expressions, and secrets.
 - **Advanced Features:** permissions, third-party authentication, caching, artifacts, and runner options.
